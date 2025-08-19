@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+
+# Ignore dataset
+DATASET/
+sign_data/
+
+# Ignore model files
+*.h5
+
+# Ignore Python cache
+__pycache__/
+*.pyc
